@@ -1,0 +1,18 @@
+{
+  "voting": {
+    "welfare_improvement": 0.21130494751989537,
+    "welfare_p_value": 0.0,
+    "manipulation_reduction": 0.32033947977086785,
+    "manipulation_p_value": 0.0,
+    "condorcet_improvement": 0.3745706801015498,
+    "condorcet_p_value": 0.0
+  },
+  "habit": {
+    "greedy_vs_random_improvement": 0.5075785540913442,
+    "greedy_vs_random_p_value": 0.0
+  },
+  "market": {
+    "clique_vs_individual_improvement": 0.29223092229739184,
+    "clique_vs_individual_p_value": 2.5837849069797e-161
+  }
+}

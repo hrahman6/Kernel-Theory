@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+simulation_log.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large result files (keep only essential)
+results/
+quick_results/
+*_complete_optimized.csv
+*_processed.csv
+
+# Keep only essential files
+!kernel_sim.py
+!kernel_sim_optimized.py
+!comprehensive_analysis.py
+!analyze_results.py
+!test_kernel_sim.py
+!README.md
