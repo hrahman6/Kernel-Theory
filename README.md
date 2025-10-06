@@ -74,7 +74,6 @@ python3 kernel_sim_optimized.py
 - **Invariance analysis** under transformations
 
 ### Implementation Features
-- **No placeholders** - all calculations are real
 - **Strategic best-response** computation
 - **Network effects** and topology robustness
 - **Statistical power analysis** (achieved power > 0.99)
